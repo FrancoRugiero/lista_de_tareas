@@ -1,0 +1,67 @@
+/* Reglas generales de la página */
+* { box-sizing: border-box; } /* Incluye padding y borde en el cálculo del ancho/alto */
+body { /* Estilos del cuerpo */
+  margin: 0; /* Quita los márgenes por defecto */
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; /* Tipografía */
+  background: #0f172a; /* Color de fondo oscuro */
+  color: #e2e8f0; /* Color de texto claro */
+  display: grid; /* Usa grid para centrar */
+  place-items: center; /* Centra vertical y horizontalmente */
+  min-height: 100vh; /* Alto mínimo del viewport */
+}
+.app { /* Contenedor de la app */
+  width: 100%; /* Ocupa todo el ancho */
+  max-width: 560px; /* Máximo ancho */
+  padding: 24px; /* Espaciado interno */
+  border-radius: 16px; /* Bordes redondeados */
+  background: #111827; /* Fondo del contenedor */
+  box-shadow: 0 10px 30px rgba(0,0,0,.3); /* Sombra suave */
+}
+h1 { margin-top: 0; } /* Quita margen superior al título */
+.new-task { /* Fila para nueva tarea */
+  display: flex; /* Pone elementos en línea */
+  gap: 8px; /* Separación entre elementos */
+}
+#taskInput { /* Campo de texto */
+  flex: 1; /* Ocupa el espacio restante */
+  padding: 12px; /* Espaciado interno */
+  border: 1px solid #334155; /* Borde */
+  border-radius: 10px; /* Redondeado */
+  background: #0b1220; /* Fondo */
+  color: #e2e8f0; /* Texto */
+}
+#addBtn { /* Botón agregar */
+  padding: 12px 16px; /* Tamaño */
+  border: 0; /* Sin borde */
+  border-radius: 10px; /* Redondeado */
+  background: #22c55e; /* Verde */
+  color: #0b1220; /* Texto */
+  font-weight: 700; /* Negrita */
+  cursor: pointer; /* Manito al pasar */
+}
+#taskList { /* Lista de tareas */
+  list-style: none; /* Sin viñetas */
+  padding: 0; /* Sin padding */
+  margin: 16px 0 0; /* Margen superior */
+}
+.task { /* Elemento de tarea */
+  display: flex; /* En fila */
+  align-items: center; /* Centra vertical */
+  justify-content: space-between; /* Separación de extremos */
+  gap: 12px; /* Separación interna */
+  padding: 12px; /* Espaciado */
+  border: 1px solid #334155; /* Borde */
+  border-radius: 10px; /* Redondeado */
+  background: #0b1220; /* Fondo */
+  margin-bottom: 8px; /* Separación entre tareas */
+}
+.task.done .title { text-decoration: line-through; opacity: .6; } /* Tareas completadas */
+.actions { display: flex; gap: 8px; } /* Contenedor de botones */
+button.small { /* Botones pequeños */
+  padding: 6px 10px; /* Tamaño */
+  border: 0; /* Sin borde */
+  border-radius: 8px; /* Redondeado */
+  cursor: pointer; /* Manito */
+}
+.complete { background: #38bdf8; color: #0b1220; } /* Botón completar */
+.delete { background: #ef4444; color: white; } /* Botón eliminar */

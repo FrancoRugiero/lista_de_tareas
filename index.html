@@ -1,0 +1,20 @@
+<!DOCTYPE html> <!-- Declara el tipo de documento HTML5 -->
+<html lang="es"> <!-- Establece el idioma del documento a español -->
+<head> <!-- Inicio del encabezado del documento -->
+  <meta charset="UTF-8"> <!-- Define la codificación de caracteres -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ajuste para dispositivos móviles -->
+  <title>Lista de tareas</title> <!-- Título que se muestra en la pestaña del navegador -->
+  <link rel="stylesheet" href="styles.css"> <!-- Vincula la hoja de estilos externa -->
+</head> <!-- Fin del encabezado -->
+<body> <!-- Inicio del cuerpo del documento -->
+  <main class="app"> <!-- Contenedor principal de la app -->
+    <h1>Lista de Tareas</h1> <!-- Título visible de la página -->
+    <div class="new-task"> <!-- Sección para crear nuevas tareas -->
+      <input id="taskInput" type="text" placeholder="Escribí una tarea..."> <!-- Campo de texto para la tarea -->
+      <button id="addBtn">Agregar</button> <!-- Botón para agregar la tarea -->
+    </div> <!-- Fin de sección nueva tarea -->
+    <ul id="taskList"></ul> <!-- Lista donde se renderizan las tareas -->
+  </main> <!-- Fin del contenedor principal -->
+  <script src="script.js"></script> <!-- Vincula el archivo de JavaScript -->
+</body> <!-- Fin del cuerpo -->
+</html> <!-- Fin del documento -->
